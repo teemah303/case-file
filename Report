@@ -1,0 +1,31 @@
+🕵️‍♂️ Case 1: The Hiring Bot with a Blind Spot
+What’s Happening:
+A company uses an AI system to screen job applicants. It automatically filters out candidates with career gaps, aiming to streamline hiring.
+What’s Problematic:
+The bot disproportionately rejects female applicants, especially those who took time off for caregiving or maternity leave. That’s a classic case of algorithmic bias—where historical data and flawed assumptions lead to unfair outcomes.
+- ⚠️ Fairness issue: Penalizes women and caregivers.
+- 🧊 Lack of transparency: Applicants don’t know why they were rejected.
+- 🕵️ No accountability: Who checks the bot’s decisions?
+One Improvement Idea:
+Retrain the AI using inclusive datasets and add logic that recognizes valid life events like caregiving. Even better—introduce a human-in-the-loop system to review edge cases before rejection.
+Blog Vibe:
+“This hiring bot thinks taking care of your kids makes you unqualified. We think it needs a reality check. Career gaps aren’t red flags—they’re life. Let’s teach our tech to see the full picture.”
+
+
+🕵️‍♀️ Case 2: The School Proctor That Can’t Read the Room
+What’s Happening:
+Schools use AI proctoring tools during online exams. These systems monitor students’ eye movements and facial expressions to detect cheating.
+What’s Problematic:
+Neurodivergent students—who may avoid eye contact or fidget—get flagged unfairly. The AI doesn’t understand that different doesn’t mean dishonest.
+- ⚠️ Bias alert: Misinterprets neurodivergent behavior.
+- 🔍 Privacy concerns: Constant webcam surveillance.
+- 🚨 False accusations: Students punished for being themselves.
+One Improvement Idea:
+Design the system with neurodiversity in mind. Allow customizable settings or opt-outs. And always pair AI alerts with human review before taking disciplinary action.
+Blog Vibe:
+“Imagine being accused of cheating just because you looked away. For neurodivergent students, that’s not a hypothetical—it’s happening. AI should support learning, not punish difference.”
+
+
+🧠 Final Thought:
+AI isn’t just code—it’s culture. If we don’t build it responsibly, it reflects our worst assumptions. But with thoughtful design, it can be a force for fairness. So let’s keep inspecting, questioning, and improving.
+🕵️‍♂️ Case closed. Until the next one.
